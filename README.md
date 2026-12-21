@@ -23,7 +23,8 @@ Black + gold single page website. Pure HTML, CSS and JS (no build tools).
 | `wooden-doors.jpg` | 16:9 | service card |
 | `storage-rack.jpg` | 16:9 | service card |
 | `drawer-unit.jpg` | 16:9 | service card |
-| `gallery-1.jpg` to `gallery-10.jpg` | 16:9 | real work slideshow (`gallery-1.jpg` also shows in About) |
+| `about.jpg` | 16:9 | About section image |
+| `gallery-1.jpg` to `gallery-10.jpg` | 16:9 | real work slideshow |
 
 Images can be `.jpg`, `.jpeg`, `.png` or `.webp`. The page finds the right file type by itself, but the file names must match exactly (lowercase, no spaces).
 
@@ -41,3 +42,7 @@ Images can be `.jpg`, `.jpeg`, `.png` or `.webp`. The page finds the right file 
 3. Add `"url"` to the JSON-LD schema in `index.html`
 4. Create a Google Business Profile with the same name, address and phone
 5. Submit the site in Google Search Console
+
+## Section colours
+
+White sections have the `light` class in `index.html` (stats, about, gallery). Remove or add `light` on a `<section>` to switch it between white and black.
